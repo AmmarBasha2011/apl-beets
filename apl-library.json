@@ -1,0 +1,20 @@
+{
+  "name": "beets",
+  "package": "beets",
+  "version": "1.0.0",
+  "title": "مكتبة beets للغة APL",
+  "description": "مكتبة beets للغة APL. كلمات عربية للغة APL تلف حزمة beets.",
+  "entry": "beets_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "beets"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "beets"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-beets"
+}
